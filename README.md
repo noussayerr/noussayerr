@@ -98,11 +98,15 @@ Email: noussayer.rahal14@gmail.com
 
 LinkedIn: [Your LinkedIn Profile]
 
-GitHub: [Your GitHub Profile]
+GitHub: https://github.com/noussayerr
 
 📊 GitHub Stats
 https://github-readme-stats.vercel.app/api?noussayerr=noussayerr&show_icons=true&theme=radical&hide_border=true
 
 https://github-readme-stats.vercel.app/api/top-langs/?noussayerr=noussayerr&layout=compact&theme=radical&hide_border=true
 
-https://github-readme-streak-stats.herokuapp.com/?user=noussayerr&theme=radical&hide_border=true
+https://github-readme-streak-stats.herokuapp.com/?user=noussayerr&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=noussayerr&show_icons=true&theme=radical
+
+https://github-readme-stats.vercel.app/api/top-langs/?username=noussayerr&layout=compact&theme=radical
+
+https://github-readme-streak-stats.herokuapp.com/?user=noussayerr&theme=radical)
